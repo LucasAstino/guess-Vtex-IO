@@ -72,12 +72,18 @@
   flex-basis: 0 !important;
   flex-shrink: 1;
   max-width: 350px !important;
+  position: relative;
 }
 .gallery--grid .galleryItem--grid :global(.vtex-stack-layout-0-x-stackContainer--shelf) {
   overflow: hidden;
 }
 .gallery--grid .galleryItem--grid :global(.vtex-product-summary-2-x-image) {
   object-fit: cover !important;
+}
+@media (max-width: 767px) {
+  .gallery--grid .galleryItem--grid {
+    max-width: 197px !important;
+  }
 }
 
 .container--layout--lp__banners_laterais-result .buttonShowMore--layout {
@@ -403,4 +409,8 @@
     white-space: nowrap;
     font-size: 14px;
   }
+}
+
+.galleryItem--normal :global(.vtex-wish-list-1-x-wishlistIconContainer) :global(.vtex-button__label)::after {
+  content: initial;
 }

@@ -8,10 +8,9 @@
       "stack-layout#shelf",
       "product-specification-badges",
       "flex-layout.row#flags-shelf",
-      "product-summary-name#shelf",
+      "flex-layout.row#name-wishlist-shelf",
       "flex-layout.row#selling-price-savings",
       "product-installments#summary"
-      // "add-to-cart-button"
     ]
   },
 
@@ -22,6 +21,15 @@
     },
     "children": ["Container-lp#shelf"]
   },
+  "flex-layout.col#shelf_name_wishlist" : {
+      "props": {
+        "blockClass": ["shelf_name_wishlist"]
+      },
+      "children": [
+        "product-summary-name#shelf__home",
+        "add-to-list-btn"
+      ]
+    },
 
   "Container-lp#shelf": {
     "props":{
@@ -29,13 +37,24 @@
     },
     "children": ["product-summary-image#shelf__default", "responsive-layout.desktop#fast-buy","responsive-layout.mobile#fast-buy"]
   },
-
+  "flex-layout.row#name-wishlist-shelf": {
+    "children": [
+      "product-summary-name#shelf",
+      "add-to-list-btn"
+    ],
+    "props": {
+      "colSizing":"auto",
+      "preserveLayoutOnMobile": true,
+      "blockClass": ["name-wishlist"]
+    }
+  },
   "product-summary-name#shelf": {
     "props": {
       "blockClass": "shelf",
       "tag": "h3"
     }
   },
+
   "product-summary-image#shelf__default": {
     "title": "Imagem do produto na prateleira",
     "props": {
@@ -79,7 +98,7 @@
   "product-installments#summary": {
     "title": "Parcelamento do produto",
     "props": {
-      "message": "ou {installmentsNumber}x sem juros de {installmentValue} no cartão de crédito",
+      "message": "ou {installmentsNumber}x sem juros de {installmentValue} no cartão",
       "blockClass": "shelf"
     }
   },
@@ -103,6 +122,7 @@
     },
     "children": ["product-highlight-wrapper"]
   },
+
   "product-list-price": {
     "title": "Preço de lista do produto",
     "props": {
