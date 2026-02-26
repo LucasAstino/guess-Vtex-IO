@@ -183,7 +183,16 @@ export function SkuFromShelf({ productQuery }: SimilarProductsVariantsProps) {
       quantity: 1,
       seller: "1",
     };
+    
     addItem([itemToAdd]);
+    const closeBtn = (document.querySelector(
+    ".guessbr-agenciafg-custom-0-x-modal-content--button"
+    ) as HTMLButtonElement | null) ||
+    (document.querySelector(
+      ".vtex-modal-layout-0-x-closeButton"
+    ) as HTMLButtonElement | null);
+
+    closeBtn?.click();
     setIsModalVisible(true);
     setTimeout(() => {
       setIsModalVisible(false);
@@ -328,7 +337,7 @@ export function SkuFromShelf({ productQuery }: SimilarProductsVariantsProps) {
                 } else {
                   setInfoerror(false);
                   handleAddToCart(addToCartSku);
-                  window.location.href = "/checkout#/cart";
+                  //window.location.href = "/checkout#/cart";
                 }
               }}
               className={handles["similar__products-addtocart"]}

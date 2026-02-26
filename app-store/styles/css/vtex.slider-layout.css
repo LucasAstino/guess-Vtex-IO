@@ -7,6 +7,73 @@
   }
 }
 
+.paginationDotsContainer--section-images {
+  bottom: -17px;
+}
+
+.paginationDot--section-images {
+  height: 2px !important;
+  width: 85px !important;
+  border-radius: 0;
+  padding: 0px;
+}
+.paginationDot--section-images--isActive {
+  background-color: #fff;
+}
+
+@media (min-width: 1025px) {
+  .sliderTrack--section-images {
+    gap: 5px;
+  }
+}
+
+.slide--section-images {
+  margin-left: 4px !important;
+  margin-right: 4px !important;
+}
+
+.imageElement--section-images:hover {
+  filter: brightness(107%);
+}
+
+@media (max-width: 1025px) {
+  .sliderTrack--images-mobile-banners {
+    display: flex;
+    flex-direction: column;
+    width: 100% !important;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 1025px) {
+  .slide--images-mobile-banners {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 767px) {
+  :global(.vtex-slider-layout-0-x-imageElement--images-mobile-banners) {
+    max-height: 250px !important;
+    margin-top: 10px !important;
+  }
+}
+.sliderLayoutContainer--shelf {
+  margin-top: 40px !important;
+}
+@media (max-width: 1025px) {
+  .sliderLayoutContainer--shelf {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 1025px) {
+  .sliderLayoutContainer--shelf-3items {
+    max-width: 203px;
+  }
+  .sliderTrack--shelf-lpbf-categorias {
+    gap: 10px;
+  }
+}
 .sliderLayoutContainer--shelf {
   max-width: 1800px;
   margin: auto;
@@ -19,7 +86,7 @@
 }
 @media (max-width: 1025px) {
   .sliderLayoutContainer--shelf .sliderArrows--shelf {
-    translate: 0 -50px;
+    translate: 0 -10px;
   }
 }
 
@@ -27,6 +94,47 @@
   padding: 0 !important;
 }
 
+.slideChildrenContainer--shelf {
+  position: relative;
+}
+.slideChildrenContainer--shelf :global(.vtex-wish-list-1-x-wishlistIconContainer) {
+  position: absolute;
+  bottom: 7%;
+  right: 2%;
+}
+.slideChildrenContainer--shelf :global(.vtex-wish-list-1-x-wishlistIconContainer) :global(.vtex-button__label)::after {
+  content: initial;
+}
+@media (max-width: 767px) {
+  .slideChildrenContainer--shelf :global(.vtex-wish-list-1-x-wishlistIconContainer) {
+    bottom: 15%;
+    right: 0%;
+  }
+}
+
+.paginationDotsContainer--shelf {
+  bottom: -15px;
+}
+@media (max-width: 1025px) {
+  .paginationDotsContainer--shelf {
+    bottom: -5px;
+  }
+}
+
+.paginationDot--shelf {
+  background-color: #D9D9D9;
+}
+
+.paginationDot--shelf--isActive {
+  background-color: #696969;
+}
+
+@media (min-width: 1026px) {
+  .sliderTrack--shelf-3items,
+  .sliderTrack--shelf-lpbf-categorias {
+    gap: 5px;
+  }
+}
 @media (max-width: 1025px) {
   .sliderLayoutContainer--carousel :global(.vtex-store-components-3-x-imageElementLink--slider__home) {
     width: 100%;
