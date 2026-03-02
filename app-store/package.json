@@ -20,5 +20,9 @@
     "custom": "gulp custom"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "framer-motion": "^12.23.12",
+    "react-markdown": "^10.1.0"
+  }
 }
