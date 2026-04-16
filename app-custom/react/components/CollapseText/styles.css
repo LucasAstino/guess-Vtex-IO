@@ -1,0 +1,51 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.container {
+  position: relative;
+}
+.collapsed {
+  /* sem regras adicionais aqui; o clamp é controlado inline */
+}
+
+.expanded {
+  display: block; /* remove os efeitos do -webkit-box */
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: initial;
+  overflow: visible;
+}
+
+/* botão */
+.button {
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 400;
+  text-decoration: underline;
+  font-size: 22px;
+  font-family: "Inter", sans-serif;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+
+/* elemento usado só para medir (fica fora da tela e invisível) */
+.measure {
+  position: absolute;
+  left: -99999px;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+  display: block; /* padrão para medição */
+  overflow: visible;
+}
+
+/* responsivo */
+@media (max-width: 767px) {
+  .button {
+    font-size: 18px;
+  }
+}

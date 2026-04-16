@@ -1,6 +1,14 @@
+.wishlistIconContainer {
+  width: auto !important;
+}
 @media (max-width: 1025px) {
   .wishlistIconContainer {
-    padding: 0 15px;
+    padding: 0 0 0 15px;
+  }
+}
+@media (max-width: 767px) {
+  .wishlistIconContainer {
+    padding: 0 0 0 15px;
   }
 }
 .wishlistIconContainer :global(.vtex-button__label) {
@@ -18,10 +26,18 @@
   border: none;
 }
 .wishlistIconContainer .outline {
-  background-image: url(assets/icons/cashback/Heart.svg);
+  background-image: url(/arquivos/icon-wishlist-new.png);
 }
 .wishlistIconContainer .wishlistIcon {
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
   background-repeat: no-repeat;
+}
+@media (min-width: 768px) {
+  .wishlistIconContainer:hover .outline {
+    background-image: url(/arquivos/icon-wishlist-hover.png);
+  }
+}
+.wishlistIconContainer :global(.vtex-wish-list-1-x-fill) {
+  background-image: url(/arquivos/icon-wishlist-selected.png) !important;
 }

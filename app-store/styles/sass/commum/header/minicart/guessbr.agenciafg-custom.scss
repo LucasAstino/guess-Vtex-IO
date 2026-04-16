@@ -39,25 +39,35 @@
   }
 
   .minicartContainer {
-    width: 420px;
+    width: 506px;
+    @media(max-width: 767px) {
+      width: 100vw;
+      box-shadow: 0 5000px 0 5000px rgba(0, 0, 0, 0.8);
+      top: 150%;
+      border-left: none;
+      border-right: none;
+    }
     background-color: white;
     position: absolute;
-    border: 1px solid #eee;
+    border: 1px solid #000000;
     top: 120%;
     right: 0;
     z-index: 999999999;
-    overflow-y: auto;
+    @media(max-height: 630px) {
+      top: -10px;
+    }
     .cartHeader {
       .cartTitle {
         display: block;
-        font-family: Futura;
-        font-weight: 400;
-        font-size: 14px;
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
+        font-family: sans-serif;
+        letter-spacing: 1px;
         margin: 0;
-        padding: 10px;
-        padding-bottom: 0;
+        padding: 25px 25px 0;
+        font-weight: 600;
+        font-size: 18px;
+        @media(max-width: 767px) {
+          padding: 20px 10px 0;
+        }
       }
       .cartSegure {
         font-weight: 400;
@@ -71,36 +81,57 @@
         text-align: center;
         width: 100%;
       }
+      .minicartCloseMobile {
+        position: absolute;
+        font-size: 35px;
+        top: 13px;
+        right: 20px;
+        transform: rotate(45deg);
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        line-height: 1;
+        font-family: none;
+        @media(max-width: 767px) {
+          right: 5px;
+        }
+      }
     }
 
     .cartItems {
-      margin-top: 1rem;
-      padding: 10px;
+      margin: 30px 0;
+      padding: 10px 25px;
       max-height: 400px;
       overflow: auto;
-  
+      @media(max-width: 767px) {
+        padding: 10px;
+      }
+
     }
 
     .cartItem {
       display: flex;
       justify-content: flex-start;
-      margin-bottom: 1rem;
+      margin-bottom: 25px;
       gap: 30px;
+      position: relative;
       .minicart__product-img {
-        width: 70px;
+        width: 56px;
       }
       .minicart__product-name {
-        max-width: 265px;
         text-overflow: ellipsis;
-        text-align: center;
-        font-weight: 600;
+        font-weight: 500;
         color: rgba(0, 0, 0, 0.87);
-        float: right;
-        font-size: 13px;
-        margin-top: 15px;
-        letter-spacing: 0.2em;
+        font-size: 14px;
+        margin-top: 0;
+        letter-spacing: 1px;
         text-transform: uppercase;
         height: auto;
+        margin-bottom: 10px;
+        max-width: 350px;
+        @media(max-width: 767px) {
+          max-width: 90%;
+        }
       }
     }
 
@@ -108,13 +139,14 @@
       display: flex;
       flex-direction: column;
       width: calc(100% - 90px);
-
+      min-height: 81px;
+      justify-content: space-between;
       .minicart__product-price {
-        text-align: end;
-        padding-right: 15px;
-        font-size: 14px;
-        font-weight: 400;
-        margin-top: 15px;
+        font-size: 16px;
+        font-weight: 500;
+        @media(max-width: 370px) {
+          font-size: 14px;
+        }
       }
       .minicart__product-un {
         text-align: end;
@@ -124,15 +156,37 @@
         text-transform: uppercase;
         padding-right: 15px;
       }
+      .minicartPrice_precoDe{
+        @media(max-width: 767px) {
+          font-size: 12px !important;
+        }
+      }
+      .minicartPrice_discount{
+        @media(max-width: 767px) {
+          font-size: 14px !important;
+        }
+      }
+      .minicartPriceGroup{
+        gap: 6px !important;
+      }
     }
 
     .minicartTotalizer{
-      font-weight: 600;
-      font-size: 12px;
-      letter-spacing: 0.2em;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1;
       margin-top: 10px;
       margin-bottom: 10px;
       text-transform: uppercase;
+      margin-bottom: 20px;
+      margin-right: 12px;
+    }
+
+    .minicartTotalizerPrice {
+        font-size: 14px;
+        letter-spacing: 1px;
+        font-weight: 400;
+        margin-left: 10px;
     }
 
     .minicartButtons {
@@ -145,16 +199,20 @@
         font-size: 16px;
         font-weight: 400;
         line-height: 16px;
-        letter-spacing: 2px;
+        letter-spacing: 1px;
         text-align: center;
         color: #000;
         background: #fff;
-        border: 2px solid #000000;
+        border: 1px solid #000000;
         text-transform: none;
         height: 40px;
         width: 48%;
         text-decoration: none;
         cursor: pointer;
+        &:hover {
+          background-color: #000;
+          color: #fff;
+        }
       }
     }
 
@@ -166,19 +224,30 @@
       color: white;
       text-decoration: none;
       padding: 0.5rem 1rem;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
       border: none;
       cursor: pointer;
       height: 40px;
       width: 48%;
+      &:hover {
+        background-color: #fff;
+        color: #000;
+        border: 1px solid #000;
+      }
     }
     .cartFooter {
       padding: 10px;
-     
+
       .minicartTotalizer {
         display: block;
         text-align: end;
       }
+    }
+
+    .minicartRemoveButton{
+      position: absolute;
+      right: 0;
+      top: -1px;
     }
   }
 }
@@ -215,4 +284,50 @@
     font-weight: 800;
     color: rgba(0, 0, 0, 0.87);
   }
+}
+
+.minicartShowMore {
+    width: 94%;
+    background: transparent;
+    padding: 8px 0;
+    cursor: pointer;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: none;
+    border-top: 1px solid #AAAAAA;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: -23px;
+    &:hover {
+      background: #F2F2F2;
+    }
+}
+
+.minicartShowLess {
+    width: 94%;
+    background: #fff;
+    padding: 8px 0;
+    cursor: pointer;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: none;
+    border-top: 1px solid #AAAAAA;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%) rotate(180deg);
+    top: 45px;
+    &:hover {
+      background: #F2F2F2;
+    }
+}
+
+:global(.vtex-store-drawer-0-x-closed--drawer__mobile) .minicartContainer{
+  box-shadow: none;
 }
