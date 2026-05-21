@@ -74,6 +74,7 @@
     flex-basis: 0 !important;
     flex-shrink: 1;
     max-width: 350px !important;
+    position: relative;
 
     :global(.vtex-stack-layout-0-x-stackContainer--shelf) {
       overflow: hidden;
@@ -81,6 +82,10 @@
 
     :global(.vtex-product-summary-2-x-image) {
       object-fit: cover !important;
+    }
+
+    @media (max-width: 767px) {
+      max-width: 197px !important;
     }
   }
 }
@@ -465,6 +470,14 @@
           font-size: 14px;
         }
       }
+    }
+  }
+}
+
+.galleryItem--normal {
+  :global(.vtex-wish-list-1-x-wishlistIconContainer){
+    :global(.vtex-button__label)::after{
+      content: initial;
     }
   }
 }

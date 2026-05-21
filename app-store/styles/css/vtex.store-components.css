@@ -2,6 +2,140 @@
   width: 100%;
 }
 
+.imageElement--background-cronometro {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+@media (max-width: 1025px) {
+  .imageElement--background-cronometro {
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 1025px) {
+  .imageElement--image-logo {
+    max-width: 250px;
+  }
+}
+
+.imageElement--image-logo {
+  width: 379px;
+  height: 78px;
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 767px) {
+  .imageElement--image-logo {
+    width: 220px;
+  }
+}
+
+.imageElement--image-logo {
+  width: 379px;
+  height: 78px;
+}
+@media (max-width: 767px) {
+  .imageElement--image-logo {
+    width: 220px;
+    height: auto;
+  }
+}
+
+.imageElement--section-images {
+  max-height: 100% !important;
+}
+
+.imageElement--section-images-categorias {
+  max-height: 100% !important;
+}
+
+@media (max-width: 767px) {
+  .flexRow--container-custom .flexRowContent--container-custom {
+    display: none;
+  }
+  .flexRowContent--container-custom .paragraph--section-title {
+    display: none !important;
+  }
+}
+.imageElement--section-images-banner {
+  margin-top: 35px;
+  margin-bottom: 70px;
+}
+@media (max-width: 1025px) {
+  .imageElement--section-images-banner {
+    margin-bottom: 20px;
+    margin-top: 17px;
+  }
+}
+
+.imageElement--shelf-image-left {
+  max-height: 753px;
+  height: 43vw;
+  margin: 8px;
+}
+@media (max-width: 1025px) {
+  .imageElement--shelf-image-left {
+    height: auto;
+    margin: 0;
+  }
+}
+
+.imageElement--shelf-image-right {
+  max-width: 947px;
+  max-height: 766px;
+  margin: 8px;
+  width: 50vw;
+}
+
+@media (max-width: 767px) {
+  .imageElement--section-images-banner {
+    max-width: 100%;
+  }
+}
+@media (max-width: 1025px) {
+  .imageElement--shelf-image-right {
+    max-width: 100% !important;
+  }
+  .imageElement--shelf-image-left {
+    width: 48%;
+  }
+}
+@media screen and (max-width: 1366px) and (max-height: 768px) {
+  .imageElement--shelf-image-right {
+    max-height: 547px !important;
+  }
+  .imageElement--shelf-image-left {
+    max-height: 553px !important;
+  }
+}
+.imageElement--section-images {
+  max-height: 80% !important;
+}
+
+@media (max-width: 767px) {
+  .flexRow--container-custom .flexRowContent--container-custom {
+    display: none;
+  }
+  .flexRowContent--container-custom .paragraph--section-title {
+    display: none !important;
+  }
+}
+.imageElement--section-images-banner {
+  width: 100%;
+}
+
+.imageElement--background-bf-geral {
+  height: inherit;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.imageElement--section-images-banner-2 {
+  width: 100%;
+}
+
 .carouselGaleryThumbs {
   display: block;
   padding: 0 15px;
