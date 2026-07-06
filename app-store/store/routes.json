@@ -41,16 +41,28 @@
   "store.custom#landing-page-livelo": {
     "path": "/livelo"
   },
+  "store.custom#landing-page-black-friday": {
+    "path": "/black-friday-2025"
+  },
+  "store.custom#landing-page-black-friday-geral": {
+    "path": "/black-friday-2025-geral"
+  },
+    "store.custom#landing-page-black-friday-categorias": {
+    "path": "/black-friday-categorias"
+  },
   "store.custom#CsvPreview": {
     "path": "/redirect"
   },
   "store.custom#contact-us": {
     "path": "/fale-conosco"
-  },  
+  },
   "store.custom#LPnew-v2": {
     "path": "/lp-new"
   },
   "store.custom#LP-shades-of-the-season": {
     "path": "/shades-of-the-season"
+  },
+  "store.custom#regulamento-livelo": {
+    "path": "/regulamento-livelo"
   }
 }

@@ -8,28 +8,54 @@
       "stack-layout#shelf",
       "product-specification-badges",
       "flex-layout.row#flags-shelf",
-      "product-summary-name#shelf",
+      "flex-layout.row#name-wishlist-shelf",
       "flex-layout.row#selling-price-savings",
       "product-installments#summary"
-      // "add-to-cart-button"
     ]
   },
-
   "stack-layout#shelf": {
     "title": "Layout empilhado da prateleira",
     "props": {
       "blockClass": "shelf"
     },
-    "children": ["Container-lp#shelf"]
+    "children": [
+      "Container-lp#shelf"
+    ]
   },
-
-  "Container-lp#shelf": {
-    "props":{
-      "blockClass":"shelf"
+  "flex-layout.col#shelf_name_wishlist": {
+    "props": {
+      "blockClass": [
+        "shelf_name_wishlist"
+      ]
     },
-    "children": ["product-summary-image#shelf__default", "responsive-layout.desktop#fast-buy","responsive-layout.mobile#fast-buy"]
+    "children": [
+      "product-summary-name#shelf__home",
+      "add-to-list-btn"
+    ]
   },
-
+  "Container-lp#shelf": {
+    "props": {
+      "blockClass": "shelf"
+    },
+    "children": [
+      "product-summary-image#shelf__default",
+      "responsive-layout.desktop#fast-buy",
+      "responsive-layout.mobile#fast-buy"
+    ]
+  },
+  "flex-layout.row#name-wishlist-shelf": {
+    "children": [
+      "product-summary-name#shelf",
+      "add-to-list-btn"
+    ],
+    "props": {
+      "colSizing": "auto",
+      "preserveLayoutOnMobile": true,
+      "blockClass": [
+        "name-wishlist"
+      ]
+    }
+  },
   "product-summary-name#shelf": {
     "props": {
       "blockClass": "shelf",
@@ -40,9 +66,9 @@
     "title": "Imagem do produto na prateleira",
     "props": {
       "hoverImage": {
-            "criteria": "index",
-            "index": 1
-        },
+        "criteria": "index",
+        "index": 1
+      },
       "showBadge": false,
       "maxHeight": 724
     }
@@ -52,7 +78,9 @@
     "props": {
       "blockClass": "collection"
     },
-    "children": ["product-highlight-text"]
+    "children": [
+      "product-highlight-text"
+    ]
   },
   "product-highlight-text": {
     "title": "Texto de destaque do produto",
@@ -79,7 +107,7 @@
   "product-installments#summary": {
     "title": "Parcelamento do produto",
     "props": {
-      "message": "ou {installmentsNumber}x sem juros de {installmentValue} no cartão de crédito",
+      "message": "ou {installmentsNumber}x sem juros de {installmentValue} no cartão",
       "blockClass": "shelf"
     }
   },
@@ -101,7 +129,9 @@
       "type": "collection",
       "blockClass": "highlights"
     },
-    "children": ["product-highlight-wrapper"]
+    "children": [
+      "product-highlight-wrapper"
+    ]
   },
   "product-list-price": {
     "title": "Preço de lista do produto",
@@ -109,12 +139,24 @@
       "message": "DE: {listPriceValue}",
       "blockClass": "product-list-price__category"
     }
+  },
+  "vtex.product-highlights@2.x:product-highlights#outlet": {
+    "props": {
+      "type": "collection",
+      "filter": {
+        "type": "show",
+        "highlightIds": [
+          "278"
+        ]
+      }
+    },
+    "children": [
+      "product-highlight-text#outlet-278"
+    ]
+  },
+  "product-highlight-text#outlet-278": {
+    "props": {
+      "message": "OUTLET"
+    }
   }
-  // "add-to-cart-button": {
-  //   "title": "Botão de adicionar ao carrinho",
-  //   "props": {
-  //     "onClickBehavior": "go-to-product-page",
-  //     "text": "Comprar"
-  //   }
-  // }
 }
